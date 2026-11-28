@@ -74,7 +74,7 @@ services:
   # Create the tunnel in the Cloudflare Zero Trust dashboard, point its public
   # hostname at  http://frontend:3000 , and paste the token into .env.
   cloudflared:
-    image: cloudflare/cloudflared:2024.10.0
+    image: cloudflare/cloudflared:2026.11.2
     restart: always
     command: tunnel --no-autoupdate run
     environment:
